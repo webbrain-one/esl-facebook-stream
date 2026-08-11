@@ -1,5 +1,12 @@
+
+
 # esl-facebook-stream
 > ESL Facebook stream client sans the fuss. Live at [esl.atx.sx](https://esl.atx.sx)
+
+
+## Configuration
+
+Edit `src/esl_facebook_client/config.json` to set your `root_url` and `default_stream`.
 
 
 ## Meta
